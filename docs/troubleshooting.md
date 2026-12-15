@@ -21,6 +21,8 @@ Start with:
 
 **Presentations or documents won't open**: `render` needs LibreOffice (anything that isn't a PDF or image) and `pdftoppm` (PDFs). If LibreOffice is a snap, keep the files under your home folder, because snaps can't see `/tmp`.
 
+**Screenshots fail with `UnknownVizError`**: the machine has no usable GPU (common in VMs and CI). Run with `WALKTHROUGH_DISABLE_GPU=1` to use software rendering.
+
 **The full-page screenshot is missing images**: `show --full` scrolls through the page first to trigger lazy loading. Very long pages are capped at 16,000 px.
 
 **A site looks logged out**: sign in once in the window's left pane. Logins are kept in the app's own browser profile, separate from your normal browser.

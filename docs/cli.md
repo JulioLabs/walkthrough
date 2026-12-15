@@ -76,6 +76,7 @@ Exit code is 0 on success. Output is JSON.
 |---|---|
 | `WALKTHROUGH_APP` | path to the window app's executable (overrides discovery) |
 | `WALKTHROUGH_NO_SANDBOX=1` | always start the window with `--no-sandbox` (Linux) |
+| `WALKTHROUGH_DISABLE_GPU=1` | software rendering, for machines without a usable GPU (VMs, CI) |
 | `WALKTHROUGH_DEBUG=1` | enables `debug-ui` (scripting and capturing the app's own UI) for windows opened with it set |
 | `WALKTHROUGH_ACTIVE` | path to an `active.json`, to drive a window opened from another directory |
 

@@ -5,6 +5,10 @@
 // the chat panel comes from that Claude Code session via the bridge.
 
 const { app, BrowserWindow, ipcMain, clipboard, shell, Menu } = require('electron');
+
+// Machines without a GPU (CI runners, some VMs) fail screenshots with
+// "UnknownVizError". WALKTHROUGH_DISABLE_GPU=1 switches to software rendering.
+if (process.env.WALKTHROUGH_DISABLE_GPU === '1') app.disableHardwareAcceleration();
 const fs = require('fs');
 const path = require('path');
 const { Session } = require('./lib/session');

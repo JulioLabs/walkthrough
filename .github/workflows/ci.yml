@@ -26,3 +26,5 @@ jobs:
           done
       - name: Smoke test (real window in Xvfb)
         run: test/smoke.sh
+        env:
+          WALKTHROUGH_DISABLE_GPU: '1'   # runners have no GPU
