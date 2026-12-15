@@ -2,6 +2,12 @@
 
 Thanks for helping. Walkthrough is built and open-sourced by the team at [PresenceWave](https://presencewave.com). Bug reports, ideas, docs fixes and pull requests are all welcome.
 
+Please follow our [code of conduct](CODE_OF_CONDUCT.md) in all project spaces.
+
+## Asking a question
+
+Use [Discussions](https://github.com/JulioLabs/walkthrough/discussions) for questions, ideas you'd like to talk through, and showing how you use Walkthrough. Issues are for bugs and concrete feature requests.
+
 ## Reporting a bug
 
 [Open an issue](https://github.com/JulioLabs/walkthrough/issues/new/choose) and choose **Bug report**. The most useful things to include:
@@ -19,7 +25,7 @@ Open an issue and choose **Feature request**. Describe what you were reviewing a
 
 ## Security issues
 
-Please **don't** open a public issue. Use **Security → Report a vulnerability** on the GitHub repo so it reaches the maintainers privately.
+Please **don't** open a public issue. [Report it privately](https://github.com/JulioLabs/walkthrough/security/advisories/new) instead; see [SECURITY.md](SECURITY.md).
 
 ## Pull requests
 
@@ -32,7 +38,7 @@ Please **don't** open a public issue. Use **Security → Report a vulnerability*
    test/smoke.sh
    ```
 5. Update the docs if behaviour changes. If Claude should behave differently, change `SKILL.md`, which is the source of truth for that.
-6. Open the pull request and describe what changed and how you tested it. Add a screenshot or short clip for UI changes.
+6. Open the pull request and describe what changed and how you tested it. Add a screenshot or short clip for UI changes. CI must pass, and a maintainer will review it; we squash-merge.
 
 ### Principles we'll hold pull requests to
 

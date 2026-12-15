@@ -129,9 +129,10 @@ demo/               sample site, sample deck, recordings, and the scripts that m
 
 ## Feedback, issues and contributing
 
-- **Found a bug or have an idea?** [Open an issue](https://github.com/JulioLabs/walkthrough/issues/new/choose). There are templates for bug reports and feature requests. For bugs, include the output of `bin/walkthrough doctor`.
-- **Security problem?** Please report it privately via **Security → Report a vulnerability**, not in a public issue.
-- **Want to contribute?** Read [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks and the principles we hold pull requests to, and [docs/development.md](docs/development.md) to run it from source.
+- **Questions or ideas?** Ask in [Discussions](https://github.com/JulioLabs/walkthrough/discussions).
+- **Found a bug or want a specific feature?** [Open an issue](https://github.com/JulioLabs/walkthrough/issues/new/choose). There are templates for bug reports and feature requests. For bugs, include the output of `bin/walkthrough doctor`.
+- **Security problem?** Please [report it privately](https://github.com/JulioLabs/walkthrough/security/advisories/new), not in a public issue. See [SECURITY.md](SECURITY.md).
+- **Want to contribute?** Read [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks and the principles we hold pull requests to, and [docs/development.md](docs/development.md) to run it from source. Everyone taking part follows the [code of conduct](CODE_OF_CONDUCT.md).
 
 ## License
 

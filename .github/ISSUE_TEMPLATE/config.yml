@@ -1,5 +1,11 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
-  - name: Usage questions and docs
+  - name: Questions and ideas
+    url: https://github.com/JulioLabs/walkthrough/discussions
+    about: Ask how to do something, share how you use Walkthrough, or float an idea before filing it.
+  - name: Report a security vulnerability
+    url: https://github.com/JulioLabs/walkthrough/security/advisories/new
+    about: Please report security problems privately, not as an issue.
+  - name: Documentation
     url: https://github.com/JulioLabs/walkthrough/tree/main/docs
     about: Getting started, usage, artifacts, troubleshooting.
