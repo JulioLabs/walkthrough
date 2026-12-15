@@ -9,7 +9,17 @@ set -euo pipefail
 ROOT=$(cd "$(dirname "$0")/.." && pwd)
 W="$ROOT/bin/walkthrough"
 WORK=$(mktemp -d)
-trap 'kill ${XVFB:-} 2>/dev/null || true; "$W" close >/dev/null 2>&1 || true; rm -rf "$WORK"' EXIT
+cleanup() {
+  local rc=$?
+  if [ $rc -ne 0 ]; then
+    echo "--- smoke test failed (exit $rc); app log:" >&2
+    tail -40 "$WORK"/.walkthrough/*/studio.log 2>/dev/null >&2 || true
+  fi
+  kill ${XVFB:-} 2>/dev/null || true
+  "$W" close >/dev/null 2>&1 || true
+  rm -rf "$WORK"
+}
+trap cleanup EXIT
 
 if command -v Xvfb >/dev/null && [ "$(uname)" = Linux ]; then
   DISP=:${SMOKE_DISPLAY:-79}
@@ -39,7 +49,7 @@ R=$("$W" open --url "file://$WORK/index.html")
 
 echo '[{"name":"One","url":"file://'"$WORK"'/index.html"},{"name":"Two","url":"file://'"$WORK"'/two.html"}]' | "$W" plan - >/dev/null && ok plan
 
-R=$("$W" show 1)
+R=$("$W" show 1) || fail "show: $R"
 [ -s "$(echo "$R" | json screenshot)" ] && ok "show → screenshot" || fail "show: $R"
 echo "$R" | grep -q smoke-error && ok "show → console error captured" || fail "console: $R"
 
