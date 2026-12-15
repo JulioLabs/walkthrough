@@ -127,9 +127,11 @@ demo/               sample site, sample deck, recordings, and the scripts that m
 .github/workflows/  CI and release builds
 ```
 
-## Contributing
+## Feedback, issues and contributing
 
-Issues and pull requests are welcome. See [docs/development.md](docs/development.md) to run it from source.
+- **Found a bug or have an idea?** [Open an issue](https://github.com/JulioLabs/walkthrough/issues/new/choose). There are templates for bug reports and feature requests. For bugs, include the output of `bin/walkthrough doctor`.
+- **Security problem?** Please report it privately via **Security → Report a vulnerability**, not in a public issue.
+- **Want to contribute?** Read [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks and the principles we hold pull requests to, and [docs/development.md](docs/development.md) to run it from source.
 
 ## License
 
