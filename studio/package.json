@@ -22,6 +22,10 @@
     "url": "https://presencewave.com"
   },
   "homepage": "https://github.com/JulioLabs/walkthrough",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JulioLabs/walkthrough.git"
+  },
   "build": {
     "appId": "com.presencewave.walkthrough",
     "productName": "Walkthrough",
@@ -74,7 +78,8 @@
       "oneClick": true,
       "perMachine": false
     },
-    "artifactName": "Walkthrough-${version}-${os}-${arch}.${ext}"
+    "artifactName": "Walkthrough-${version}-${os}-${arch}.${ext}",
+    "publish": null
   },
   "desktopName": "walkthrough-studio.desktop"
 }
